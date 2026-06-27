@@ -1,64 +1,152 @@
 # Chart Selection Justification
 
-## KPI Cards
-**Question answered:** What is the overall business performance?  
-**Chart type:** KPI cards.  
-**Fields used:** Sales, Profit, Profit Margin, Average Order Value, Return Rate.  
-**Design principle:** Important summary metrics are placed at the top for quick leadership review.  
-**Mistake avoided:** Avoided hiding key numbers inside detailed charts.
+## 1. Sales Trend View
 
-## Sales Trend View
-**Question answered:** How are sales and profit changing over time?  
-**Chart type:** Line chart.  
-**Fields used:** Order Date on columns, Sales and/or Profit on rows.  
-**Design principle:** Time-based data is shown using a chronological line chart.  
-**Mistake avoided:** Avoided using pie charts for time trends.
+**Business Question:**
+How do sales change over time?
 
-## Regional Performance View
-**Question answered:** Which regions or states perform best?  
-**Chart type:** Bar chart or map.  
-**Fields used:** Region or State, Sales, Profit, Profit Margin.  
-**Design principle:** Sorting by profit makes high and low performers easy to compare.  
-**Mistake avoided:** Avoided unsorted bars that make comparison difficult.
+**Why this chart?**
+I used a line chart because it is the best way to show trends over time and makes it easy to see increases and decreases in sales.
 
-## Category Profitability View
-**Question answered:** Which categories and sub-categories drive profit or losses?  
-**Chart type:** Horizontal bar chart or highlight table.  
-**Fields used:** Category, Sub-Category, Sales, Profit, Profit Margin.  
-**Design principle:** Profit is emphasized because leadership needs profitability, not only sales volume.  
-**Mistake avoided:** Avoided judging category performance only by sales.
+**Fields Used:**
 
-## Customer Segment View
-**Question answered:** Which customer segments are most valuable or risky?  
-**Chart type:** Bar chart.  
-**Fields used:** Customer Segment, Sales, Profit, Return Rate.  
-**Design principle:** Segment comparison is simple and readable.  
-**Mistake avoided:** Avoided overloading the chart with too many measures.
+* X-axis: Order Date (Month)
+* Y-axis: Sales
 
-## Shipping Performance View
-**Question answered:** How does shipping mode and delivery delay affect performance?  
-**Chart type:** Bar chart by shipping mode and delay bucket.  
-**Fields used:** Ship Mode, Shipping Delay Bucket, Delivery Days, Profit, Return Rate, Customer Rating.  
-**Design principle:** Delay buckets make operational performance easier to understand.  
-**Mistake avoided:** Avoided showing every delivery-day value separately when buckets are clearer.
+**Design Principle:**
+The chart uses a simple layout with clear labels and a continuous line to make the trend easy to understand.
 
-## Discount vs Profit View
-**Question answered:** Does higher discounting reduce profit?  
-**Chart type:** Scatter plot.  
-**Fields used:** Discount, Profit, Sales, Category or Segment for color.  
-**Design principle:** Scatter plots show relationships between two numerical fields.  
-**Mistake avoided:** Avoided using a pie chart for relationship analysis.
+**Mistake Avoided:**
+I did not use a pie chart or bar chart because they are not suitable for showing time-based trends.
 
-## Return Analysis View
-**Question answered:** Where are returns concentrated?  
-**Chart type:** Bar chart or highlight table.  
-**Fields used:** Return Flag, Category, Segment, Region, Return Rate.  
-**Design principle:** Return rate is more useful than only return count because groups may have different order volumes.  
-**Mistake avoided:** Avoided comparing only raw return counts without considering order count.
+---
 
-## Filters and Interaction
-**Question answered:** How do performance patterns change by region, category, segment, date, ship mode, or campaign channel?  
-**Chart type:** Dashboard filters and action filter.  
-**Fields used:** Region, Category, Customer Segment, Order Date, Ship Mode, Campaign Channel.  
-**Design principle:** Interactive filtering helps leadership explore business questions.  
-**Mistake avoided:** Avoided creating a static dashboard with no decision-making interaction.
+## 2. Regional Performance View
+
+**Business Question:**
+Which region has the highest sales?
+
+**Why this chart?**
+I used a horizontal bar chart because it makes it easy to compare sales between different regions.
+
+**Fields Used:**
+
+* Y-axis: Region
+* X-axis: Sales
+* Colour: Profit
+
+**Design Principle:**
+The bars are sorted to make comparison easier.
+
+**Mistake Avoided:**
+I avoided using a pie chart because it is harder to compare multiple regions.
+
+---
+
+## 3. Category Profitability View
+
+**Business Question:**
+Which categories and sub-categories generate the highest profit?
+
+**Why this chart?**
+A bar chart clearly compares profit across different product categories and sub-categories.
+
+**Fields Used:**
+
+* Category
+* Sub-Category
+* Profit
+* Colour: Profit
+
+**Design Principle:**
+The colours help show higher and lower profit values.
+
+**Mistake Avoided:**
+I avoided using unnecessary 3D charts or too many colours.
+
+---
+
+## 4. Customer Segment View
+
+**Business Question:**
+Which customer segment generates the highest sales?
+
+**Why this chart?**
+A bar chart makes it easy to compare sales between customer segments.
+
+**Fields Used:**
+
+* Customer Segment
+* Sales
+
+**Design Principle:**
+The chart has clear labels and is easy to read.
+
+**Mistake Avoided:**
+I avoided adding extra information that would make the chart difficult to understand.
+
+---
+
+## 5. Shipping Performance View
+
+**Business Question:**
+Which shipping mode has the longest delivery time?
+
+**Why this chart?**
+A horizontal bar chart makes it easy to compare average delivery days for each shipping mode.
+
+**Fields Used:**
+
+* Ship Mode
+* Average Delivery Days
+* Colour: Shipping Delay Bucket
+
+**Design Principle:**
+Different colours make the delivery delay categories easier to understand.
+
+**Mistake Avoided:**
+I avoided using a line chart because shipping modes are categories, not time-based data.
+
+---
+
+## 6. Discount vs Profit View
+
+**Business Question:**
+How does discount affect profit?
+
+**Why this chart?**
+I used a scatter plot because it shows the relationship between discount and profit.
+
+**Fields Used:**
+
+* X-axis: Discount
+* Y-axis: Profit
+* Size: Sales
+
+**Design Principle:**
+The chart helps identify patterns and possible outliers.
+
+**Mistake Avoided:**
+I did not connect the points with lines because each point represents a separate value.
+
+---
+
+## 7. Return Analysis View
+
+**Business Question:**
+Which product categories have the highest returns?
+
+**Why this chart?**
+A bar chart makes it easy to compare return counts across categories.
+
+**Fields Used:**
+
+* Category
+* Return Flag
+* Colour: Category
+
+**Design Principle:**
+The chart is simple and allows quick comparison between categories.
+
+**Mistake Avoided:**
+I avoided using a pie chart because it would make comparison more difficult.

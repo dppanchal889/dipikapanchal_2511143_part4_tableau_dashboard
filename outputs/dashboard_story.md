@@ -1,29 +1,52 @@
 # Dashboard Story
 
 ## Executive Summary
-The executive dashboard shows that the retail business is profitable overall, with total sales of ₹217,017,651.92, total profit of ₹33,306,312.84, and an overall profit margin of 15.3%. The strongest profit contribution comes from Technology, while return and discount risks are more visible in Furniture and high-discount orders.
 
-## What Is Performing Well
-Technology is performing very well and is the main profit driver. South is the strongest region by profit, which suggests that this region may have better sales mix, stronger demand, or better operating efficiency. Organic is also the strongest campaign channel by total profit.
+This dashboard gives an overall view of the company's sales and business performance. It combines sales, profit, customer segments, product categories, shipping performance, discounts, and returns into one dashboard. The business generated total sales of **£217,017,651.92** with a total profit of **£33,306,312.84**, resulting in a **15.35% profit margin**. The dashboard helps management quickly understand what is working well and which areas need improvement.
 
-## What Is Underperforming
-Furniture has a much weaker profit margin than Technology and also has the highest return rate. Some high-discount orders are loss-making, especially orders with discounts between 30% and 50%. These areas should be reviewed because they can reduce overall business profitability.
+---
 
-## Visible Risks
-The main risks are deep discounting, Furniture returns, and delivery delays in Standard Class shipping. If these risks are not controlled, the business may continue to grow sales while losing profit in selected areas.
+## What is Performing Well
 
-## Visible Opportunities
-The business can grow by focusing on profitable Technology products, learning from South region performance, and improving return prevention in Furniture. Leadership can also use the dashboard filters to identify which regions, customer segments, and campaigns create the best profitable growth.
+The company is making a good overall profit with a profit margin of more than 15%. Sales remain fairly consistent throughout the year, with higher sales in February and October. The South region has the highest sales compared to the other regions. Technology products, especially Copiers, Accessories, Phones, and Machines, generate the highest profit. The Home Office customer segment also performs slightly better than the other customer segments.
+
+---
+
+## What is Underperforming
+
+The West region has lower sales than the South and North regions. Furniture and Office Supplies generate less profit compared to Technology products. Standard Class shipping takes the longest delivery time, and Furniture products have the highest number of returns.
+
+---
+
+## Business Risks
+
+The dashboard shows that giving higher discounts does not always increase profit. Large discounts can reduce profit margins. Long delivery times and higher return rates may also affect customer satisfaction and increase business costs.
+
+---
+
+## Business Opportunities
+
+The company has an opportunity to increase sales in lower-performing regions by following the successful approach used in the South region. Since Technology products generate high profits, the company can continue investing in these products. Improving shipping performance and reducing product returns can also improve customer satisfaction and overall business performance.
+
+---
 
 ## Recommended Business Actions
-1. Protect Technology margins and avoid unnecessary discounts on high-performing products.
-2. Review Furniture return reasons and improve product quality, packaging, or customer information.
-3. Create discount approval rules for discounts above 30%.
-4. Study South region performance and apply successful actions to other regions.
-5. Monitor Standard Class shipping delays and compare them with customer ratings and return rates.
+
+* Improve sales performance in the West region.
+* Continue promoting high-profit Technology products.
+* Review the discount strategy to avoid unnecessary profit loss.
+* Improve Standard Class shipping to reduce delivery time.
+* Investigate why Furniture products have a higher return rate.
+* Continue monitoring customer segments to identify future growth opportunities.
+
+---
 
 ## Limitations of the Dashboard
-The dashboard uses only the provided sales dataset. It does not include external market conditions, inventory data, exact return reasons, customer complaints, or competitor pricing. Because of this, the dashboard can identify patterns but cannot fully explain every cause without further analysis.
+
+This dashboard only shows historical sales data. It does not explain why sales increased or decreased. Information such as customer feedback, marketing campaigns, competitor activities, and inventory levels is not included. Therefore, additional analysis may be needed before making business decisions.
+
+---
 
 ## Suggested Next Analysis
-The next analysis should focus on return root causes, discount profitability by product, regional sales mix, and shipping delay impact on customer satisfaction. A deeper customer-level analysis can also help identify repeat customers, high-value customers, and segments with higher return risk.
+
+As a next step, the company can analyse customer purchasing behaviour, product-level profitability, reasons for product returns, and the effectiveness of marketing campaigns. Predicting future sales trends and identifying the best discount levels could also help improve business performance.

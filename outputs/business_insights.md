@@ -1,49 +1,141 @@
 # Business Insights
 
-## 1. Sales Trend
-**Observation:** Sales fluctuate by month instead of following a perfectly stable pattern.  
-**Data evidence:** The highest monthly sales month is August 2025 with sales of ₹10,861,499.92.  
-**Business interpretation:** Leadership should investigate whether seasonality, campaigns, or category mix caused this stronger month.  
-**Recommended action:** Compare campaign channel and category performance during high-sales months.
+## Insight 1 – Sales Trend
 
-## 2. Regional Performance
-**Observation:** South is the strongest region by profit.  
-**Data evidence:** South generated profit of ₹9,987,912.33.  
-**Business interpretation:** South may have better sales mix, stronger customers, or better operating efficiency.  
-**Recommended action:** Study South region practices and apply successful tactics to lower-performing regions.
+**Observation:**
+Sales fluctuate throughout the year, with strong performance in February and October and lower sales during April.
 
-## 3. Category Profitability
-**Observation:** Technology is the main profit driver.  
-**Data evidence:** Technology generated profit of ₹28,043,309.91, much higher than Furniture and Office Supplies.  
-**Business interpretation:** Technology products are important for overall profitability and should be protected from unnecessary discounting.  
-**Recommended action:** Prioritize profitable technology sub-categories such as Copiers, Accessories, Phones, and Machines.
+**Data Evidence:**
+The Sales Trend View shows sales increasing to approximately 20M in February, dropping to around 15M in April, and recovering to nearly 20M in October.
 
-## 4. Furniture Return Risk
-**Observation:** Furniture has the highest return rate among categories.  
-**Data evidence:** Furniture return rate is about 7.7%, compared with 3.0% for Technology and 3.7% for Office Supplies.  
-**Business interpretation:** Furniture may have issues related to damage, customer expectations, delivery, or product quality.  
-**Recommended action:** Review furniture return reasons, packaging, supplier quality, and delivery handling.
+**Business Interpretation:**
+Sales performance appears to be seasonal, indicating periods of higher and lower customer demand.
 
-## 5. Customer Segment Behavior
-**Observation:** Home Office is the largest profit segment but also has higher return risk.  
-**Data evidence:** Home Office profit is ₹11,555,047.08 and return rate is about 5.7%.  
-**Business interpretation:** Home Office customers are valuable, but returns may reduce future profitability.  
-**Recommended action:** Create targeted support, clearer product information, and return-prevention actions for Home Office customers.
+**Recommended Action:**
+Investigate the marketing campaigns, promotions, or external factors that contributed to the strong performance in February and October, and apply similar strategies during weaker months.
 
-## 6. Discount Impact
-**Observation:** Higher discounting reduces profitability.  
-**Data evidence:** Orders with 0% discount generated profit of ₹13,519,757.69, while 30–50% discount orders had negative profit of ₹-102,494.13.  
-**Business interpretation:** Deep discounting may increase sales but can destroy profit.  
-**Recommended action:** Set discount guardrails and require approval for discounts above 30%.
+---
 
-## 7. Shipping Performance
-**Observation:** Standard Class has the longest average delivery delay.  
-**Data evidence:** Standard Class average delivery days are about 4.71, compared with 0.40 for Same Day.  
-**Business interpretation:** Standard Class may create customer experience risk, especially if delays connect to returns or lower ratings.  
-**Recommended action:** Monitor delayed Standard Class orders and compare return rate and customer rating by delay bucket.
+## Insight 2 – Regional Performance
 
-## 8. Business Risk and Opportunity
-**Observation:** Overall performance is profitable, but risk is concentrated in discounts and returns.  
-**Data evidence:** Overall profit margin is 15.3%, but high-discount orders and Furniture returns weaken performance.  
-**Business interpretation:** The business has growth opportunities, but uncontrolled discounts and returns can reduce profit.  
-**Recommended action:** Focus leadership review on discount policy, furniture returns, and scaling profitable technology products.
+**Observation:**
+The South region generates the highest sales, while the West region records the lowest sales.
+
+**Data Evidence:**
+Regional sales are approximately:
+
+* South: 65M
+* North: 55M
+* East: 50M
+* West: 49M
+
+**Business Interpretation:**
+The South region is the strongest performing market, whereas the West region has growth potential.
+
+**Recommended Action:**
+Study successful sales strategies in the South region and implement similar initiatives in the West region to improve performance.
+
+---
+
+## Insight 3 – Category and Sub-Category Profitability
+
+**Observation:**
+Technology is the most profitable product category, particularly Copiers, Accessories, Phones, and Machines.
+
+**Data Evidence:**
+Technology sub-categories each generate approximately 6–7 million in profit, while Furniture and Office Supplies produce significantly lower profits.
+
+**Business Interpretation:**
+Technology products are the company's primary profit drivers.
+
+**Recommended Action:**
+Increase investment in Technology products while reviewing pricing, marketing, and inventory strategies for lower-performing categories.
+
+---
+
+## Insight 4 – Customer Segment Behaviour
+
+**Observation:**
+The Home Office segment generates the highest sales, followed closely by Consumer, while Corporate contributes slightly less.
+
+**Data Evidence:**
+Sales by segment are approximately:
+
+* Home Office: 11.6M
+* Consumer: 11.0M
+* Corporate: 10.7M
+
+**Business Interpretation:**
+Although all customer segments perform well, the Home Office segment provides the highest revenue contribution.
+
+**Recommended Action:**
+Develop targeted marketing campaigns and loyalty programs for Home Office customers while identifying opportunities to increase Corporate sales.
+
+---
+
+## Insight 5 – Discount Impact
+
+**Observation:**
+Higher discounts do not consistently result in higher profit.
+
+**Data Evidence:**
+The Discount vs Profit chart shows that the highest profit is achieved around a discount level of approximately 165, whereas larger discounts do not necessarily increase profitability.
+
+**Business Interpretation:**
+Offering excessive discounts may reduce profit margins without delivering proportional business benefits.
+
+**Recommended Action:**
+Review discount policies and determine the optimal discount level that maximizes both sales and profitability.
+
+---
+
+## Insight 6 – Shipping Performance
+
+**Observation:**
+Standard Class has the longest average delivery time, while Same Day has the shortest.
+
+**Data Evidence:**
+The Shipping Performance chart indicates:
+
+* Standard Class ≈ 12 days
+* Second Class ≈ 11 days
+* First Class ≈ 10 days
+* Same Day ≈ 4 days
+
+**Business Interpretation:**
+Delivery performance varies significantly across shipping modes and may affect customer satisfaction.
+
+**Recommended Action:**
+Evaluate logistics processes for slower shipping methods and identify opportunities to reduce delivery times.
+
+---
+
+## Insight 7 – Return Pattern
+
+**Observation:**
+Furniture records the highest number of returned products, while Technology has the fewest returns.
+
+**Data Evidence:**
+The Return Analysis chart shows Furniture with the largest return count, followed by Office Supplies and Technology.
+
+**Business Interpretation:**
+Higher return rates in Furniture may indicate product quality issues, shipping damage, or customer expectation gaps.
+
+**Recommended Action:**
+Investigate the reasons for Furniture returns and implement corrective measures such as improved packaging, quality control, or clearer product descriptions.
+
+---
+
+## Insight 8 – Business Risk and Opportunity
+
+**Observation:**
+The dashboard highlights significant opportunities to improve profitability by focusing on high-performing regions, profitable Technology products, optimized discount strategies, and improved delivery performance.
+
+**Data Evidence:**
+Technology generates the highest profits, the South region leads sales, while Standard Class shipping and Furniture returns present operational challenges.
+
+**Business Interpretation:**
+Targeted improvements in pricing, logistics, and product strategy can further increase profitability and customer satisfaction.
+
+**Recommended Action:**
+Prioritize investment in profitable product lines and regions while reducing operational inefficiencies related to shipping delays and product returns.

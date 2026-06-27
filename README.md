@@ -1,115 +1,140 @@
-# Part 4 Tableau Dashboard
-
-## Repository Name
-Recommended GitHub repository name:
-
-`dipikapanchal_2511143_part4_tableau_dashboard`
+# Retail Executive Tableau Dashboard
 
 ## Business Problem Summary
-The retail leadership team needs an executive Tableau dashboard to monitor sales performance, profitability, regional performance, customer segment behavior, category profitability, shipping performance, discount impact, and return patterns. The dashboard should support business decision-making instead of only showing separate charts.
+
+The objective of this project was to build an executive Tableau dashboard for a retail company. The dashboard helps management monitor sales, profit, customer segments, product categories, shipping performance, discounts, and product returns. It provides a single view of business performance to support better decision-making.
+
+---
 
 ## Dataset Description
-The dataset file is stored in `data/dashboard_sales_data.xlsx`.
 
-Main fields inspected:
+The dataset used in this project is:
 
-- Date fields: `order_date`, `ship_date`
-- Geographic fields: `region`, `state`, `city`
-- Categorical fields: `customer_segment`, `category`, `sub_category`, `product_name`, `ship_mode`, `campaign_channel`
-- Numerical measures: `sales`, `quantity`, `discount`, `profit`, `delivery_days`, `customer_rating`
-- Binary/flag field: `return_flag`
+`data/dashboard_sales_data.xlsx`
 
-Dataset size used for planning: 4,200 records and 4,200 unique orders.
+The dataset contains retail order information, including:
+
+* Order Date
+* Ship Date
+* Region
+* Customer Segment
+* Category
+* Sub-Category
+* Sales
+* Profit
+* Discount
+* Ship Mode
+* Return Flag
+* Delivery Days
+
+The data was connected directly to Tableau without modifying the original Excel file.
+
+---
 
 ## Tableau Workbook Description
-The Tableau packaged workbook must be saved as:
+
+The Tableau workbook is saved as:
 
 `tableau/executive_dashboard.twbx`
 
-The workbook should include one executive dashboard and supporting sheets for trend, region, category, segment, shipping, discount, and return analysis.
+The workbook contains:
+
+* Sales Trend View
+* Regional Performance View
+* Category Profitability View
+* Customer Segment View
+* Shipping Performance View
+* Discount vs Profit View
+* Return Analysis View
+* Executive Dashboard with KPI cards and interactive filters
+
+---
 
 ## Calculated Fields Created
-Create these calculated fields in Tableau:
 
-1. **Profit Margin**  
-   `SUM([Profit]) / SUM([Sales])`
+The following calculated fields were created in Tableau:
 
-2. **Cost**  
-   `[Sales] - [Profit]`
+* Profit Margin = Profit / Sales
+* Cost = Sales - Profit
+* Average Order Value = Sales / Number of Orders
+* Return Rate = Returned Orders / Total Orders
+* Shipping Delay Bucket = Fast, Standard, and Delayed delivery categories
 
-3. **Average Order Value**  
-   `SUM([Sales]) / COUNTD([Order ID])`
-
-4. **Return Rate**  
-   `SUM([Return Flag]) / COUNTD([Order ID])`
-
-5. **Shipping Delay Bucket**  
-   ```text
-   IF [Delivery Days] <= 1 THEN "0-1 days"
-   ELSEIF [Delivery Days] <= 3 THEN "2-3 days"
-   ELSEIF [Delivery Days] <= 5 THEN "4-5 days"
-   ELSE "6+ days"
-   END
-   ```
-
-Optional useful calculated field:
-
-6. **Profit Status**  
-   `IF SUM([Profit]) >= 0 THEN "Profitable" ELSE "Loss Making" END`
+---
 
 ## Dashboard Components
-The executive dashboard should include:
 
-- KPI cards: Total Sales, Total Profit, Profit Margin, Average Order Value, Return Rate
-- Sales trend line chart
-- Regional performance bar chart or map
-- Category and sub-category profitability chart
-- Customer segment comparison chart
-- Shipping performance chart
-- Discount vs profit scatter plot
-- Return analysis chart
+The dashboard includes:
+
+* Dashboard title
+* Total Sales KPI
+* Total Profit KPI
+* Profit Margin KPI
+* Sales Trend chart
+* Regional Performance chart
+* Category Profitability chart
+* Customer Segment chart
+* Shipping Performance chart
+* Discount vs Profit chart
+* Return Analysis chart
+
+---
 
 ## Filters and Interactions Used
-Recommended filters:
 
-- Region
-- Category
-- Customer Segment
-- Order Date
-- Ship Mode
-- Campaign Channel
+Interactive filters included:
 
-Recommended interaction:
+* Region
+* Category
+* Customer Segment
 
-- Click a region or category chart to filter the rest of the dashboard.
+Dashboard filter actions were applied so that selecting values in the filters updates all charts automatically.
 
-## Key Business Insights Summary
-The dataset shows total sales of ₹217,017,651.92, total profit of ₹33,306,312.84, profit margin of 15.3%, average order value of ₹51,670.87, and return rate of 4.5%. South is the highest-profit region, while Technology is the strongest profit category. Returns are highest in Furniture, so leadership should review product quality, delivery issues, and customer expectations in this area.
+---
+
+## Key Business Insights
+
+Some important findings from the dashboard are:
+
+* Sales remain fairly stable throughout the year.
+* The South region generates the highest sales.
+* Technology products contribute the highest profit.
+* The Home Office customer segment has the highest sales.
+* Higher discounts do not always result in higher profit.
+* Standard Class shipping has the longest delivery time.
+* Furniture products have the highest number of returns.
+* There are opportunities to improve lower-performing regions and reduce product returns.
+
+---
 
 ## Dashboard Story Summary
-The dashboard should tell a leadership story from overall performance to business drivers. Start with KPI cards, then explain sales trend, regional differences, category profitability, customer segment behavior, discount impact, shipping performance, and return risk. The final dashboard should help leadership identify where to grow, where to control discounting, and where to reduce return or shipping risk.
+
+The dashboard provides a complete view of business performance by combining sales, profit, customer behaviour, shipping performance, discounts, and returns. It helps identify strong-performing areas, business risks, and opportunities for improvement. The dashboard supports management in making informed business decisions.
+
+---
 
 ## Assumptions and Limitations
-- The `return_flag` field is assumed to use 1 for returned orders and 0 for non-returned orders.
-- `delivery_days` is assumed to be the number of days between order and shipping or delivery.
-- Profit margin is calculated as profit divided by sales.
-- Average order value is calculated using unique order count.
-- The dashboard is based only on the provided dataset and does not include external market, cost, or customer satisfaction data.
+
+### Assumptions
+
+* The dataset is accurate and complete.
+* Delivery Days and Return Flag values are correct.
+* All calculations are based on the available dataset.
+
+### Limitations
+
+* The dashboard uses historical data only.
+* Marketing campaigns, customer feedback, and inventory information are not included.
+* The dashboard does not predict future sales or customer behaviour.
+
+---
 
 ## Screenshots Included
-Place the following screenshots in the `screenshots/` folder after exporting from Tableau:
 
-- `full_dashboard.png`
-- `sales_trend_view.png`
-- `regional_performance_view.png`
-- `category_profitability_view.png`
-- `filter_interaction_view.png`
+The repository includes the following screenshots:
 
-## Final Submission Checklist
-- Dataset is in `data/`
-- Tableau packaged workbook is in `tableau/`
-- Output markdown files are in `outputs/`
-- Screenshots are in `screenshots/`
-- README is complete
-- All required files are non-empty
-- GitHub repository opens in incognito/private browser
+* full_dashboard.png
+* sales_trend_view.png
+* regional_performance_view.png
+* category_profitability_view.png
+* filter_interaction_view.png
